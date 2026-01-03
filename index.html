@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>周杰伦 Jay Chou - 音乐才子的世界</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Jay Chou</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#music" class="nav-link">音乐作品</a></li>
+                <li><a href="#life" class="nav-link">个人生活</a></li>
+                <li><a href="#gallery" class="nav-link">相册</a></li>
+                <li><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页部分 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">周杰伦 Jay Chou</h1>
+                <p class="hero-subtitle">华语流行音乐天王 | 创作歌手 | 演员 | 导演</p>
+                <p class="hero-description">
+                    从《可爱女人》到《告白气球》，从青涩少年到音乐教父，
+                    他用独特的音乐风格征服了整个华语乐坛，创造了一个又一个经典传奇。
+                </p>
+                <button class="cta-button">探索更多</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500&h=600&fit=crop" alt="周杰伦" id="heroImg">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- 音乐作品部分 -->
+    <section id="music" class="music-section">
+        <div class="container">
+            <h2 class="section-title">音乐作品</h2>
+            <div class="music-categories">
+                <button class="category-btn active" data-category="albums">专辑</button>
+                <button class="category-btn" data-category="singles">单曲</button>
+                <button class="category-btn" data-category="collaborations">合作作品</button>
+            </div>
+            
+            <div class="music-grid" id="musicGrid">
+                <!-- 专辑数据将通过JS动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 个人生活部分 -->
+    <section id="life" class="life-section">
+        <div class="container">
+            <h2 class="section-title">个人生活</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">1979年1月18日</div>
+                    <div class="timeline-content">
+                        <h3>出生</h3>
+                        <p>出生于台湾省新北市淡水区，父亲是生物老师，母亲是美术老师。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2000年</div>
+                    <div class="timeline-content">
+                        <h3>出道</h3>
+                        <p>发行首张专辑《Jay》，正式出道，开始了他的音乐生涯。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2005年</div>
+                    <div class="timeline-content">
+                        <h3>结婚</h3>
+                        <p>与昆凌在英国约克郡塞尔比镇的同名教堂举行婚礼。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2015年</div>
+                    <div class="timeline-content">
+                        <h3>导演</h3>
+                        <p>执导电影《不能说的秘密2》，展现其多方面的艺术才华。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 相册部分 -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">相册</h2>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="concert">演唱会</button>
+                <button class="filter-btn" data-filter="daily">日常</button>
+                <button class="filter-btn" data-filter="studio">录音室</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- 图片数据将通过JS动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系部分 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>邮箱</h3>
+                            <p>info@jay-chou.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>电话</h3>
+                            <p>+886-2-1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>地址</h3>
+                            <p>台湾省台北市</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="您的姓名" required>
+                    <input type="email" placeholder="您的邮箱" required>
+                    <textarea placeholder="留言内容" rows="5" required></textarea>
+                    <button type="submit">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Jay Chou</h3>
+                    <p>音乐改变世界，创意点亮人生</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#music">音乐作品</a></li>
+                        <li><a href="#life">个人生活</a></li>
+                        <li><a href="#gallery">相册</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jay Chou Official Blog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
